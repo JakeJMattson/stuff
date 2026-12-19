@@ -1,4 +1,4 @@
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Jake's Stuff"
 
 [markup.goldmark.renderer]
